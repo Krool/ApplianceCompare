@@ -671,9 +671,11 @@ body[data-density="compact"] .score-bar .num { font-size: 13px; }
     45deg, var(--ink-3) 0 4px, transparent 4px 8px
   );
 }
-.score-bar.conf-limited .bar > div { background: #b58a3c; }
-.score-bar.conf-solid   .bar > div { background: var(--accent); }
-.score-bar.conf-strong  .bar > div { background: #1f7a4a; }
+/* One colour for every score: red and green bars read as bad and good, but they meant how many
+   reviews back the score, so an 85 was red and an 81 green. The word beside the bar says that. */
+.score-bar.conf-limited .bar > div { background: var(--ink-3); }
+.score-bar.conf-solid   .bar > div,
+.score-bar.conf-strong  .bar > div { background: var(--ink-2); }
 .score-bar.conf-thin    .conf { color: #a05a3a; }
 .score-bar.conf-limited .conf { color: #8a6420; }
 .score-bar.conf-solid   .conf { color: var(--ink-2); }
